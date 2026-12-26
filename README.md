@@ -1,22 +1,16 @@
 # Christian Yongwhan Lim
 
-I’m a computer scientist and educator focused on algorithms and competitive learning. I teach competitive programming at Columbia University, coach ICPC teams, and direct internships at the ICPC Foundation.
+I teach competitive programming at Columbia University, coach ICPC teams, and direct internships at the ICPC Foundation. My published research includes network centrality and competitive learning.
 
-[Publications](https://www.yongwhan.io/publications) · [Teaching](https://www.yongwhan.io/teaching) · [ICPC](https://www.yongwhan.io/icpc)
+[ICPC University](https://u.icpc.global/) · [Columbia teaching](https://www.yongwhan.io/teaching) · [Publications](https://www.yongwhan.io/publications)
 
 ## Start here
 
-| Project | What you can use |
-| --- | --- |
-| [Competitive Programming Library](https://github.com/yongwhan/competitive-programming-library) | C++ algorithm and data structure references, indexed by topic, with runnable examples |
-| [Competitive Learning](https://github.com/yongwhan/competitive-learning) | Columbia course links, Science Honors Program slides, and the Mexico training camp workshop and editorial |
-| [Competitive Programming Solutions](https://github.com/yongwhan/competitive-programming-solutions) | Nearly 1,800 C++ solutions from five judges, searchable by problem ID |
-| [ICPC Contest Catalogue](https://github.com/yongwhan/contests) | My working fork for the ICPC contest archive collaboration |
+- **Learn or train a team.** Follow the [ICPC University curriculum](https://u.icpc.global/curriculum/) and try its [mapped starter problems](https://u.icpc.global/problems/starter-set/). My [teaching archive](https://github.com/yongwhan/competitive-learning) collects specific course and camp materials.
+- **Run an algorithm.** Try the [five-minute C++17 quickstart](https://github.com/yongwhan/competitive-programming-library#quickstart) and browse the [header guide](https://github.com/yongwhan/competitive-programming-library/blob/master/docs/headers.md).
+- **Find a past solution.** Search the [problem catalog](https://github.com/yongwhan/competitive-programming-solutions/blob/main/index/problems.csv) by judge or ID.
+- **Prepare a contest.** Open the [ICPC contest tools and standards](https://u.icpc.global/tools_and_docs/) or browse the [contest catalogue](https://github.com/yongwhan/contests).
 
-## Published research
+## Contest development
 
-My [publication record](https://www.yongwhan.io/publications) includes work on network centrality and competitive learning.
-
-## ICPC
-
-I’ve coached Columbia teams at two World Finals and work on training, contest development, and internships. My [ICPC record](https://www.yongwhan.io/icpc) documents that work, including how we review problems before release.
+As chief judge for the 2026 Mid-Central Division 2 contest, I used independent solutions and adversarial tests to review a 14-problem release. The [case study](https://www.yongwhan.io/selected-work#contest-development) shows a sample that caught an incorrect assumption about negative lateness. [ICPC University’s contest tools](https://u.icpc.global/tools_and_docs/) collects resources for teams running their own contests.
