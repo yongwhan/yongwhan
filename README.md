@@ -13,4 +13,4 @@ I teach competitive programming at Columbia University, coach ICPC teams, and di
 
 ## Contest development
 
-As chief judge for the 2026 Mid-Central Division 2 contest, I used independent solutions and adversarial tests to review a 14-problem release. The [case study](https://www.yongwhan.io/selected-work#contest-development) shows a sample that caught an incorrect assumption about negative lateness. [ICPC University’s contest tools](https://u.icpc.global/tools_and_docs/) collects resources for teams running their own contests.
+As chief judge for the 2026 Mid-Central Division 2 contest, I used independent solutions and adversarial tests to review a 14-problem release. The [case study](https://www.yongwhan.io/selected-work#contest-development) shows a sample that caught an incorrect assumption about negative lateness. [ICPC University’s organizer guide](https://u.icpc.global/tools_and_docs/) points teams to standards and resources for running their own contests.
