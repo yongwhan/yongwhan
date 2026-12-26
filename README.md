@@ -1,8 +1,8 @@
 # Christian Yongwhan Lim
 
-I’m a computer scientist working on algorithms and AI systems. I teach competitive programming at Columbia University, coach ICPC teams, and direct internships at the ICPC Foundation.
+I’m a computer scientist and educator focused on algorithms and competitive learning. I teach competitive programming at Columbia University, coach ICPC teams, and direct internships at the ICPC Foundation.
 
-[Website](https://www.yongwhan.io/) · [Publications](https://www.yongwhan.io/publications) · [Teaching](https://www.yongwhan.io/teaching) · [Résumé](https://www.yongwhan.io/resume)
+[Publications](https://www.yongwhan.io/publications) · [Teaching](https://www.yongwhan.io/teaching) · [ICPC](https://www.yongwhan.io/icpc)
 
 ## Start here
 
@@ -13,11 +13,9 @@ I’m a computer scientist working on algorithms and AI systems. I teach competi
 | [Competitive Programming Solutions](https://github.com/yongwhan/competitive-programming-solutions) | Nearly 1,800 C++ solutions from five judges, searchable by problem ID |
 | [ICPC Contest Catalogue](https://github.com/yongwhan/contests) | My working fork for the ICPC contest archive collaboration |
 
-## Research and engineering
+## Published research
 
-My [research agenda](https://www.yongwhan.io/research) covers algorithmic foundations and how people learn to solve unfamiliar problems. The [publication record](https://www.yongwhan.io/publications) includes work on network centrality and competitive learning.
-
-For a public AI engineering example, see the [merged Arklex integration test](https://github.com/arklexai/Agent-First-Organization/pull/248/files). It checks that an agent can answer a product question and handle an order-status follow-up in the same conversation.
+My [publication record](https://www.yongwhan.io/publications) includes work on network centrality and competitive learning.
 
 ## ICPC
 
