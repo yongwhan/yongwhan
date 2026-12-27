@@ -1,6 +1,8 @@
 # Christian Yongwhan Lim
 
-I teach competitive programming at Columbia University, coach ICPC teams, and direct internships at the ICPC Foundation. My published research includes network centrality and competitive learning.
+I’m Chief Scientist at a stealth startup. My public work spans algorithms, network science, and testing AI systems. I teach algorithms at Columbia, coach ICPC teams, and direct internships at the ICPC Foundation.
+
+[Research agenda](https://www.yongwhan.io/research) · [Merged Arklex integration test](https://github.com/arklexai/Agent-First-Organization/pull/248/files) · [C++ library release](https://github.com/yongwhan/competitive-programming-library/releases/tag/v1.0.0)
 
 [ICPC University](https://u.icpc.global/) · [Columbia teaching](https://www.yongwhan.io/teaching) · [Publications](https://www.yongwhan.io/publications)
 
