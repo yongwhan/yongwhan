@@ -6,7 +6,7 @@ My public research includes network diffusion and sparse Fourier learning for Li
 
 [OOPSLA 2024 paper](https://doi.org/10.1145/3649840) · [Publications](https://www.yongwhan.io/publications)
 
-[Research agenda](https://www.yongwhan.io/research) · [Merged Arklex integration test](https://github.com/arklexai/Agent-First-Organization/pull/248/files) · [C++ library release](https://github.com/yongwhan/competitive-programming-library/releases/latest)
+[Research agenda](https://www.yongwhan.io/research) · [C++ library release](https://github.com/yongwhan/competitive-programming-library/releases/latest)
 
 [ICPC University](https://u.icpc.global/) · [Columbia teaching](https://www.yongwhan.io/teaching)
 
