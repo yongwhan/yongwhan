@@ -1,22 +1,20 @@
 # Christian Yongwhan Lim
 
-I’m Chief Scientist at a stealth startup. I teach algorithms at Columbia University, coach ICPC teams, and direct internships at the ICPC Foundation.
+I study algorithms and how people and machines learn. I work as an AI Chief Scientist, teach competitive programming at Columbia, and lead the ICPC Foundation’s internship program.
 
-My public research includes network diffusion and sparse Fourier learning for Linux kernel data-race prediction.
+## Research
 
-[OOPSLA 2024 paper](https://doi.org/10.1145/3649840) · [Publications](https://www.yongwhan.io/publications)
+- **Which rating better tracks ICPC placement?** In the [ICPC World Finals ratings study](https://github.com/yongwhan/icpc-world-finals-rating-prediction), I compare the maximum and mean pre-contest Codeforces ratings for the same teams. The repository includes the frozen analysis data and commands to regenerate the tables and figures.
+- **Can sparse Fourier learning predict data races?** My coauthors and I studied this question in the Linux kernel. [OOPSLA 2024 paper](https://doi.org/10.1145/3649840)
+- **How do competing rumors spread through a network?** My coauthors and I modeled their spread and studied how network structure affects it. [Competitive Rumor Spread in Social Networks](https://doi.org/10.1145/3040230.3040233)
 
-[Research agenda](https://www.yongwhan.io/research) · [C++ library release](https://github.com/yongwhan/competitive-programming-library/releases/latest)
+[Publications](https://www.yongwhan.io/publications) · [Research agenda](https://www.yongwhan.io/research) · [ORCID](https://orcid.org/0009-0003-9651-2894)
 
-[ICPC University](https://u.icpc.global/) · [Columbia teaching](https://www.yongwhan.io/teaching)
+## Algorithms and teaching
 
-## Start here
+- **Use a C++17 implementation.** The [contest library](https://github.com/yongwhan/competitive-programming-library) links algorithms to constraints, runnable examples, and verification cases. The [codebook](https://yongwhan.github.io/competitive-programming-library/) searches by operation or judge URL.
+- **Learn or teach an algorithm.** The [Competitive Learning archive](https://github.com/yongwhan/competitive-learning) contains Columbia course links, a first C++ practice session, and a dynamic programming workshop with exercises and an answer key. For a full training sequence, use the [ICPC University curriculum](https://u.icpc.global/curriculum/).
+- **Look up a past submission.** Search the [solutions catalog](https://github.com/yongwhan/competitive-programming-solutions/blob/main/index/problems.csv) by judge, title, or problem ID.
+- **Prepare a contest.** Start with [ICPC contest tools and standards](https://u.icpc.global/tools_and_docs/). In my [chief judge case study](https://www.yongwhan.io/selected-work#contest-development), I show how a sample with negative lateness exposed a bug before release.
 
-- **Try the C++ library.** [Use it in a contest](https://github.com/yongwhan/competitive-programming-library#use-it-in-a-contest) or browse the [header guide](https://github.com/yongwhan/competitive-programming-library/blob/master/docs/headers.md).
-- **Learn or train a team.** Follow the [ICPC University curriculum](https://u.icpc.global/curriculum/) and try its [mapped starter problems](https://u.icpc.global/problems/starter-set/). My [teaching archive](https://github.com/yongwhan/competitive-learning) collects specific course and camp materials.
-- **Find a past solution.** Search the [problem catalog](https://github.com/yongwhan/competitive-programming-solutions/blob/main/index/problems.csv) by judge or ID.
-- **Prepare a contest.** Open the [ICPC contest tools and standards](https://u.icpc.global/tools_and_docs/) or browse the [contest catalogue](https://github.com/icpc-contest-archive/contests).
-
-## Contest development
-
-As chief judge for the 2026 Mid-Central Division 2 contest, I used independent solutions and adversarial tests to review a 14-problem release. The [case study](https://www.yongwhan.io/selected-work#contest-development) shows a sample that caught an incorrect assumption about negative lateness. [ICPC University’s organizer guide](https://u.icpc.global/tools_and_docs/) points teams to standards and resources for running their own contests.
+[Website and teaching record](https://www.yongwhan.io/)
