@@ -2,6 +2,8 @@
 
 I study algorithms and how people and machines learn. I work as an AI Chief Scientist, teach competitive programming at Columbia, and lead the ICPC Foundation’s internship program.
 
+**[Try it](https://github.com/yongwhan/competitive-programming-library/blob/master/docs/contest.md#five-minute-walkthrough-cses-school-dance)** — Build and check a C++17 solution for CSES School Dance in five minutes.
+
 ## Research
 
 - **Which rating better tracks ICPC placement?** In the [ICPC World Finals ratings study](https://github.com/yongwhan/icpc-world-finals-rating-prediction), I compare the maximum and mean pre-contest Codeforces ratings for the same teams. The repository includes the frozen analysis data and commands to regenerate the tables and figures.
