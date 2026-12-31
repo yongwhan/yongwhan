@@ -5,7 +5,7 @@ I study algorithms and how people and machines learn. I work as an AI Chief Scie
 ## Research
 
 - **Which rating better tracks ICPC placement?** In the [ICPC World Finals ratings study](https://github.com/yongwhan/icpc-world-finals-rating-prediction), I compare the maximum and mean pre-contest Codeforces ratings for the same teams. The repository includes the frozen analysis data and commands to regenerate the tables and figures.
-- **Can sparse Fourier learning predict data races?** My coauthors and I studied this question in the Linux kernel. [OOPSLA 2024 paper](https://doi.org/10.1145/3649840)
+- **Can sparse Fourier learning predict data races?** My coauthors and I used sparse Fourier learning to predict which execution traces can occur in the Linux kernel, then used those predictions to find data races. [OOPSLA 2024 paper](https://doi.org/10.1145/3649840) · [HBFourier replication artifact](https://doi.org/10.6084/m9.figshare.25365340.v1)
 - **How do competing rumors spread through a network?** My coauthors and I modeled their spread and studied how network structure affects it. [Competitive Rumor Spread in Social Networks](https://doi.org/10.1145/3040230.3040233)
 
 [Publications](https://www.yongwhan.io/publications) · [Research agenda](https://www.yongwhan.io/research) · [ORCID](https://orcid.org/0009-0003-9651-2894)
